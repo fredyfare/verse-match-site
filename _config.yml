@@ -1,0 +1,5 @@
+title: VerseMatch
+description: Soporte y política de privacidad de VerseMatch, la app para memorizar versículos de la Biblia.
+lang: es-MX
+theme: jekyll-theme-primer
+exclude: [README.md]
